@@ -21,7 +21,8 @@ The 40-case demo intentionally exits **2**: 26 supported and 14 unsupported resu
 Exit0 means supported explanations, including would-stop decisions; exit2 also covers
 argument errors; exit1 invalid input or delivery failure. Help0 requires successful
 delivery. Output files must be fresh; existing destinations/input aliases are rejected.
-View the saved [JSON demo](reports/verification-reviewed/demo.json). To generate the Markdown version locally, use the command above with a fresh output path.
+View the saved [JSON demo](reports/verification-reviewed/demo.json). To generate
+the Markdown report, use the command above with a fresh output path.
 
 API: `redirectlab.parse(raw_bytes)` admits bounded JSON syntax, then
 `redirectlab.evaluate(native_document)` validates the entire native/schema document

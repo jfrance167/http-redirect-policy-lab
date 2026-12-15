@@ -20,8 +20,10 @@ directory to repeat; installed Bandit1.9.4 required for SAST. No tool installs p
 | JSON/Markdown demos |40 rows each;exit2;36675/104408 bytes |
 
 [Final receipt](reports/verification-reviewed/results.json) binds11 app/test/verifier/
-fixture/contract hashes; independently recomputed/matched. All six artifacts in the
-pre-code [freeze receipt](research/fixture-freeze.json) still match. Original 18-test
+fixture/contract hashes; independently recomputed/matched. The original run verified all six artifacts in the
+[freeze receipt](research/fixture-freeze.json). Five are included in this snapshot.
+The historical `ORACLE-REVIEW.md` is absent, so only those five hashes can be
+rechecked here. Original 18-test
 successful verifier remains in reports/verification-first; the final added test is
 bytes-subclass/alias/count admission. No post-freeze contract/oracle/cap changes.
 
